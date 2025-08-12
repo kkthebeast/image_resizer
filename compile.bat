@@ -1,0 +1,1 @@
+pyinstaller --onefile --icon=image_resizer.ico image_resizer.py
